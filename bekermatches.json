@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-04T10:08:24Z",
+ "bijgewerkt": "2026-12-05T15:16:06Z",
  "seizoen": "Seizoen 2026/2027",
  "editie": "6fd85acb-0929-43e7-9747-509b0a9a6995",
  "wedstrijden": {
@@ -337,12 +337,12 @@
    "away_team": "KVC Westerlo",
    "home_team_id": "116",
    "away_team_id": "241",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 3,
+   "away_score": 2,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "FullTime",
    "slug": "seizoen-2026-2027-croky-cup-1-royale-union-saint-gilloise-vs-kvc-westerlo"
   },
   "04dbb493-898c-436d-ab9c-2bce3c99123e": {
@@ -373,12 +373,12 @@
    "away_team": "SK Beveren",
    "home_team_id": "123",
    "away_team_id": "2414",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 1,
+   "away_score": 2,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "FullTime",
    "slug": "seizoen-2026-2027-croky-cup-1-club-brugge-vs-sk-beveren"
   },
   "2f55d309-bba3-465e-b486-81973e7e27d9": {
