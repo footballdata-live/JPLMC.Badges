@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-05T15:16:06Z",
+ "bijgewerkt": "2026-12-06T15:18:18Z",
  "seizoen": "Seizoen 2026/2027",
  "editie": "6fd85acb-0929-43e7-9747-509b0a9a6995",
  "wedstrijden": {
@@ -319,12 +319,12 @@
    "away_team": "Cercle Brugge",
    "home_team_id": "236",
    "away_team_id": "235",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 3,
+   "away_score": 0,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "PostMatch",
    "slug": "seizoen-2026-2027-croky-cup-1-sv-zulte-waregem-vs-cercle-brugge"
   },
   "a48048ee-d2e4-4150-ae64-4a7e8923d409": {
@@ -355,12 +355,12 @@
    "away_team": "STVV",
    "home_team_id": "243",
    "away_team_id": "244",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 2,
+   "away_score": 1,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "PostMatch",
    "slug": "seizoen-2026-2027-croky-cup-1-sporting-charleroi-vs-stvv"
   },
   "1be5f634-19cc-42fb-9dc6-d7150f48a05d": {
@@ -391,12 +391,12 @@
    "away_team": "Standard de Liège",
    "home_team_id": "238",
    "away_team_id": "239",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 2,
+   "away_score": 1,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "PostMatch",
    "slug": "seizoen-2026-2027-croky-cup-1-raal-la-louviere-vs-standard-de-liege"
   },
   "b92cc352-6c6d-4e59-8a05-3804c1183b71": {
@@ -409,12 +409,12 @@
    "away_team": "KRC Genk",
    "home_team_id": "",
    "away_team_id": "146",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 0,
+   "away_score": 4,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "PostMatch",
    "slug": "seizoen-2026-2027-croky-cup-1-k-beerschot-va-vs-krc-genk"
   },
   "c0742906-d0f6-4089-8b18-997e51e104bd": {
@@ -427,12 +427,12 @@
    "away_team": "KV Mechelen",
    "home_team_id": "",
    "away_team_id": "237",
-   "home_score": null,
-   "away_score": null,
+   "home_score": 1,
+   "away_score": 0,
    "home_pens": null,
    "away_pens": null,
-   "status": "-",
-   "status_type": "PreMatch",
+   "status": "FT",
+   "status_type": "PostMatch",
    "slug": "seizoen-2026-2027-croky-cup-1-union-rochefortoise-vs-kv-mechelen"
   }
  }
