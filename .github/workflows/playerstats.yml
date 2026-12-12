@@ -1,6 +1,9 @@
 # =============================================================================
-#  playerstats.yml v2 - bouwt playerstats.json voor de clubfanpages
+#  playerstats.yml v3 - bouwt playerstats.json voor de clubfanpages
 # =============================================================================
+#  v3 (12/12/2026): roept bouw_playerstats_v2.0.py aan. BSD schafte de
+#  v1-API af (410 Gone); v2.0 leest player-stats via de v2-route.
+#
 #  Draait IN de repo footballdata-live/JPLMC.Badges zelf. Daardoor is er geen
 #  PAT nodig: de ingebouwde GITHUB_TOKEN volstaat om terug te committen.
 #  Dat scheelt een vervaldatum, en de vorige tokens verliepen op 1 september.
@@ -62,7 +65,7 @@ jobs:
         env:
           BSD_KEY: ${{ secrets.BSD_KEY }}
         run: |
-          python3 bouw_playerstats_v1.0.py \
+          python3 bouw_playerstats_v2.0.py \
             --uit playerstats.json \
             --matches matches.json
 
