@@ -1,6 +1,10 @@
 # =============================================================================
-#  euromatches.yml v5 - bouwt euromatches.json voor de clubfanpages
+#  euromatches.yml v6 - bouwt euromatches.json voor de clubfanpages
 # =============================================================================
+#  v6 (12/12/2026): roept bouw_euromatches_v2.0.py aan. BSD schafte de
+#  v1-API af (410 Gone); sinds 27/11 werd er niets meer bijgewerkt. v2.0
+#  leest de events via /api/v2/events/ en de stadions via /api/v2/venues/.
+#
 #  Draait IN de repo footballdata-live/JPLMC.Badges zelf. Daardoor is er geen
 #  PAT nodig: de ingebouwde GITHUB_TOKEN volstaat om terug te committen.
 #  Zelfde patroon als playerstats.yml v2.
@@ -72,7 +76,7 @@ jobs:
         run: |
           # -u is niet optioneel: zonder die vlag verschijnt er geen enkele
           # regel in de log tot het script klaar is.
-          python3 -u bouw_euromatches_v1.5.py --toon
+          python3 -u bouw_euromatches_v2.0.py --toon
 
       - name: Committen als er iets veranderd is
         run: |
