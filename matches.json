@@ -1407,7 +1407,7 @@
     "title": "KAA Gent - Cercle Brugge",
     "home_team": "KAA Gent",
     "away_team": "Cercle Brugge",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-23T19:45:00+00:00",
     "round": 18
   },
   "212873": {
@@ -1416,7 +1416,7 @@
     "title": "KV Kortrijk - RSC Anderlecht",
     "home_team": "KV Kortrijk",
     "away_team": "RSC Anderlecht",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-24T17:30:00+00:00",
     "round": 18
   },
   "212874": {
@@ -1425,7 +1425,7 @@
     "title": "KV Mechelen - Lommel SK",
     "home_team": "KV Mechelen",
     "away_team": "Lommel SK",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-22T19:45:00+00:00",
     "round": 18
   },
   "212875": {
@@ -1434,7 +1434,7 @@
     "title": "RC Sporting Charleroi - Royal Antwerp FC",
     "home_team": "RC Sporting Charleroi",
     "away_team": "Royal Antwerp FC",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-23T17:15:00+00:00",
     "round": 18
   },
   "212876": {
@@ -1443,7 +1443,7 @@
     "title": "Royale Union Saint-Gilloise - SK Beveren",
     "home_team": "Royale Union Saint-Gilloise",
     "away_team": "SK Beveren",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-24T15:00:00+00:00",
     "round": 18
   },
   "212877": {
@@ -1452,7 +1452,7 @@
     "title": "Standard Liège - KVC Westerlo",
     "home_team": "Standard Liège",
     "away_team": "KVC Westerlo",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-24T12:30:00+00:00",
     "round": 18
   },
   "212881": {
@@ -1461,7 +1461,7 @@
     "title": "KRC Genk - SV Zulte Waregem",
     "home_team": "KRC Genk",
     "away_team": "SV Zulte Waregem",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-24T18:15:00+00:00",
     "round": 18
   },
   "212882": {
@@ -1470,7 +1470,7 @@
     "title": "Oud-Heverlee Leuven - Sint-Truidense VV",
     "home_team": "Oud-Heverlee Leuven",
     "away_team": "Sint-Truidense VV",
-    "event_date": "2027-01-23T16:00:00+00:00",
+    "event_date": "2027-01-23T15:00:00+00:00",
     "round": 18
   },
   "212883": {
@@ -1479,7 +1479,7 @@
     "title": "Cercle Brugge - Standard Liège",
     "home_team": "Cercle Brugge",
     "away_team": "Standard Liège",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-29T19:45:00+00:00",
     "round": 19
   },
   "212884": {
@@ -1488,7 +1488,7 @@
     "title": "KVC Westerlo - KRC Genk",
     "home_team": "KVC Westerlo",
     "away_team": "KRC Genk",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-30T19:45:00+00:00",
     "round": 19
   },
   "212885": {
@@ -1497,7 +1497,7 @@
     "title": "Lommel SK - Oud-Heverlee Leuven",
     "home_team": "Lommel SK",
     "away_team": "Oud-Heverlee Leuven",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-30T17:15:00+00:00",
     "round": 19
   },
   "212886": {
@@ -1506,7 +1506,7 @@
     "title": "RAAL La Louvière - RC Sporting Charleroi",
     "home_team": "RAAL La Louvière",
     "away_team": "RC Sporting Charleroi",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-30T15:00:00+00:00",
     "round": 19
   },
   "212887": {
@@ -1515,7 +1515,7 @@
     "title": "RSC Anderlecht - KAA Gent",
     "home_team": "RSC Anderlecht",
     "away_team": "KAA Gent",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-31T17:30:00+00:00",
     "round": 19
   },
   "212888": {
@@ -1524,7 +1524,7 @@
     "title": "Royal Antwerp FC - Club Brugge KV",
     "home_team": "Royal Antwerp FC",
     "away_team": "Club Brugge KV",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-31T12:30:00+00:00",
     "round": 19
   },
   "212889": {
@@ -1533,7 +1533,7 @@
     "title": "SK Beveren - KV Kortrijk",
     "home_team": "SK Beveren",
     "away_team": "KV Kortrijk",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-30T19:45:00+00:00",
     "round": 19
   },
   "212890": {
@@ -1542,7 +1542,7 @@
     "title": "SV Zulte Waregem - Royale Union Saint-Gilloise",
     "home_team": "SV Zulte Waregem",
     "away_team": "Royale Union Saint-Gilloise",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-31T15:00:00+00:00",
     "round": 19
   },
   "212891": {
@@ -1551,7 +1551,7 @@
     "title": "Sint-Truidense VV - KV Mechelen",
     "home_team": "Sint-Truidense VV",
     "away_team": "KV Mechelen",
-    "event_date": "2027-01-30T16:00:00+00:00",
+    "event_date": "2027-01-31T18:15:00+00:00",
     "round": 19
   },
   "212892": {
@@ -1560,7 +1560,7 @@
     "title": "Club Brugge KV - Standard Liège",
     "home_team": "Club Brugge KV",
     "away_team": "Standard Liège",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-05T19:45:00+00:00",
     "round": 20
   },
   "212893": {
@@ -1569,7 +1569,7 @@
     "title": "KAA Gent - SK Beveren",
     "home_team": "KAA Gent",
     "away_team": "SK Beveren",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-06T19:45:00+00:00",
     "round": 20
   },
   "212894": {
@@ -1578,7 +1578,7 @@
     "title": "KRC Genk - Royal Antwerp FC",
     "home_team": "KRC Genk",
     "away_team": "Royal Antwerp FC",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-07T12:30:00+00:00",
     "round": 20
   },
   "212895": {
@@ -1587,7 +1587,7 @@
     "title": "KV Kortrijk - RAAL La Louvière",
     "home_team": "KV Kortrijk",
     "away_team": "RAAL La Louvière",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-06T17:15:00+00:00",
     "round": 20
   },
   "212896": {
@@ -1596,7 +1596,7 @@
     "title": "KV Mechelen - Cercle Brugge",
     "home_team": "KV Mechelen",
     "away_team": "Cercle Brugge",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-06T19:45:00+00:00",
     "round": 20
   },
   "212897": {
@@ -1605,7 +1605,7 @@
     "title": "Oud-Heverlee Leuven - RSC Anderlecht",
     "home_team": "Oud-Heverlee Leuven",
     "away_team": "RSC Anderlecht",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-07T17:30:00+00:00",
     "round": 20
   },
   "212898": {
@@ -1614,7 +1614,7 @@
     "title": "RC Sporting Charleroi - KVC Westerlo",
     "home_team": "RC Sporting Charleroi",
     "away_team": "KVC Westerlo",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-06T15:00:00+00:00",
     "round": 20
   },
   "212899": {
@@ -1623,7 +1623,7 @@
     "title": "Royale Union Saint-Gilloise - Sint-Truidense VV",
     "home_team": "Royale Union Saint-Gilloise",
     "away_team": "Sint-Truidense VV",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-07T15:00:00+00:00",
     "round": 20
   },
   "212900": {
@@ -1632,7 +1632,7 @@
     "title": "SV Zulte Waregem - Lommel SK",
     "home_team": "SV Zulte Waregem",
     "away_team": "Lommel SK",
-    "event_date": "2027-02-06T16:00:00+00:00",
+    "event_date": "2027-02-07T18:15:00+00:00",
     "round": 20
   },
   "212901": {
@@ -1641,7 +1641,7 @@
     "title": "Cercle Brugge - RC Sporting Charleroi",
     "home_team": "Cercle Brugge",
     "away_team": "RC Sporting Charleroi",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-13T17:15:00+00:00",
     "round": 21
   },
   "212902": {
@@ -1650,7 +1650,7 @@
     "title": "KVC Westerlo - Club Brugge KV",
     "home_team": "KVC Westerlo",
     "away_team": "Club Brugge KV",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-13T15:00:00+00:00",
     "round": 21
   },
   "212903": {
@@ -1659,7 +1659,7 @@
     "title": "Lommel SK - Royale Union Saint-Gilloise",
     "home_team": "Lommel SK",
     "away_team": "Royale Union Saint-Gilloise",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-14T12:30:00+00:00",
     "round": 21
   },
   "212904": {
@@ -1668,7 +1668,7 @@
     "title": "RAAL La Louvière - Oud-Heverlee Leuven",
     "home_team": "RAAL La Louvière",
     "away_team": "Oud-Heverlee Leuven",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-13T19:45:00+00:00",
     "round": 21
   },
   "212905": {
@@ -1677,7 +1677,7 @@
     "title": "RSC Anderlecht - KV Mechelen",
     "home_team": "RSC Anderlecht",
     "away_team": "KV Mechelen",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-14T17:30:00+00:00",
     "round": 21
   },
   "212906": {
@@ -1686,7 +1686,7 @@
     "title": "Royal Antwerp FC - KV Kortrijk",
     "home_team": "Royal Antwerp FC",
     "away_team": "KV Kortrijk",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-14T18:15:00+00:00",
     "round": 21
   },
   "212907": {
@@ -1695,7 +1695,7 @@
     "title": "SK Beveren - KRC Genk",
     "home_team": "SK Beveren",
     "away_team": "KRC Genk",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-14T15:00:00+00:00",
     "round": 21
   },
   "212908": {
@@ -1704,7 +1704,7 @@
     "title": "Sint-Truidense VV - KAA Gent",
     "home_team": "Sint-Truidense VV",
     "away_team": "KAA Gent",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-13T19:45:00+00:00",
     "round": 21
   },
   "212909": {
@@ -1713,7 +1713,7 @@
     "title": "Standard Liège - SV Zulte Waregem",
     "home_team": "Standard Liège",
     "away_team": "SV Zulte Waregem",
-    "event_date": "2027-02-13T16:00:00+00:00",
+    "event_date": "2027-02-12T19:45:00+00:00",
     "round": 21
   },
   "212910": {
@@ -1722,7 +1722,7 @@
     "title": "Club Brugge KV - Lommel SK",
     "home_team": "Club Brugge KV",
     "away_team": "Lommel SK",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-20T17:15:00+00:00",
     "round": 22
   },
   "212911": {
@@ -1731,7 +1731,7 @@
     "title": "KAA Gent - RAAL La Louvière",
     "home_team": "KAA Gent",
     "away_team": "RAAL La Louvière",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-21T15:00:00+00:00",
     "round": 22
   },
   "212912": {
@@ -1740,7 +1740,7 @@
     "title": "KV Kortrijk - KRC Genk",
     "home_team": "KV Kortrijk",
     "away_team": "KRC Genk",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-20T19:45:00+00:00",
     "round": 22
   },
   "212913": {
@@ -1749,7 +1749,7 @@
     "title": "KV Mechelen - SK Beveren",
     "home_team": "KV Mechelen",
     "away_team": "SK Beveren",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-20T15:00:00+00:00",
     "round": 22
   },
   "212914": {
@@ -1758,7 +1758,7 @@
     "title": "Oud-Heverlee Leuven - Royal Antwerp FC",
     "home_team": "Oud-Heverlee Leuven",
     "away_team": "Royal Antwerp FC",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-19T19:45:00+00:00",
     "round": 22
   },
   "212915": {
@@ -1767,7 +1767,7 @@
     "title": "RC Sporting Charleroi - Standard Liège",
     "home_team": "RC Sporting Charleroi",
     "away_team": "Standard Liège",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-20T19:45:00+00:00",
     "round": 22
   },
   "212916": {
@@ -1776,7 +1776,7 @@
     "title": "Royale Union Saint-Gilloise - KVC Westerlo",
     "home_team": "Royale Union Saint-Gilloise",
     "away_team": "KVC Westerlo",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-21T12:30:00+00:00",
     "round": 22
   },
   "212917": {
@@ -1785,7 +1785,7 @@
     "title": "SV Zulte Waregem - RSC Anderlecht",
     "home_team": "SV Zulte Waregem",
     "away_team": "RSC Anderlecht",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-21T17:30:00+00:00",
     "round": 22
   },
   "212918": {
@@ -1794,7 +1794,7 @@
     "title": "Sint-Truidense VV - Cercle Brugge",
     "home_team": "Sint-Truidense VV",
     "away_team": "Cercle Brugge",
-    "event_date": "2027-02-20T16:00:00+00:00",
+    "event_date": "2027-02-21T18:15:00+00:00",
     "round": 22
   },
   "212919": {
@@ -1803,7 +1803,7 @@
     "title": "Cercle Brugge - Oud-Heverlee Leuven",
     "home_team": "Cercle Brugge",
     "away_team": "Oud-Heverlee Leuven",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-27T17:15:00+00:00",
     "round": 23
   },
   "212920": {
@@ -1812,7 +1812,7 @@
     "title": "KRC Genk - Royale Union Saint-Gilloise",
     "home_team": "KRC Genk",
     "away_team": "Royale Union Saint-Gilloise",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-28T12:30:00+00:00",
     "round": 23
   },
   "212921": {
@@ -1821,7 +1821,7 @@
     "title": "KVC Westerlo - KV Mechelen",
     "home_team": "KVC Westerlo",
     "away_team": "KV Mechelen",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-27T19:45:00+00:00",
     "round": 23
   },
   "212922": {
@@ -1830,7 +1830,7 @@
     "title": "Lommel SK - KV Kortrijk",
     "home_team": "Lommel SK",
     "away_team": "KV Kortrijk",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-27T15:00:00+00:00",
     "round": 23
   },
   "212923": {
@@ -1839,7 +1839,7 @@
     "title": "RAAL La Louvière - Sint-Truidense VV",
     "home_team": "RAAL La Louvière",
     "away_team": "Sint-Truidense VV",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-28T18:15:00+00:00",
     "round": 23
   },
   "212924": {
@@ -1848,7 +1848,7 @@
     "title": "RSC Anderlecht - Club Brugge KV",
     "home_team": "RSC Anderlecht",
     "away_team": "Club Brugge KV",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-28T17:30:00+00:00",
     "round": 23
   },
   "212925": {
@@ -1857,7 +1857,7 @@
     "title": "Royal Antwerp FC - SV Zulte Waregem",
     "home_team": "Royal Antwerp FC",
     "away_team": "SV Zulte Waregem",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-27T19:45:00+00:00",
     "round": 23
   },
   "212926": {
@@ -1866,7 +1866,7 @@
     "title": "SK Beveren - RC Sporting Charleroi",
     "home_team": "SK Beveren",
     "away_team": "RC Sporting Charleroi",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-26T19:45:00+00:00",
     "round": 23
   },
   "212927": {
@@ -1875,7 +1875,7 @@
     "title": "Standard Liège - KAA Gent",
     "home_team": "Standard Liège",
     "away_team": "KAA Gent",
-    "event_date": "2027-02-27T16:00:00+00:00",
+    "event_date": "2027-02-28T15:00:00+00:00",
     "round": 23
   },
   "212928": {
@@ -1884,7 +1884,7 @@
     "title": "Club Brugge KV - SK Beveren",
     "home_team": "Club Brugge KV",
     "away_team": "SK Beveren",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-06T15:00:00+00:00",
     "round": 24
   },
   "212929": {
@@ -1893,7 +1893,7 @@
     "title": "KAA Gent - RC Sporting Charleroi",
     "home_team": "KAA Gent",
     "away_team": "RC Sporting Charleroi",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-07T12:30:00+00:00",
     "round": 24
   },
   "212930": {
@@ -1902,7 +1902,7 @@
     "title": "KV Mechelen - KV Kortrijk",
     "home_team": "KV Mechelen",
     "away_team": "KV Kortrijk",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-06T17:15:00+00:00",
     "round": 24
   },
   "212931": {
@@ -1911,7 +1911,7 @@
     "title": "KVC Westerlo - RSC Anderlecht",
     "home_team": "KVC Westerlo",
     "away_team": "RSC Anderlecht",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-06T19:45:00+00:00",
     "round": 24
   },
   "212932": {
@@ -1920,7 +1920,7 @@
     "title": "Oud-Heverlee Leuven - KRC Genk",
     "home_team": "Oud-Heverlee Leuven",
     "away_team": "KRC Genk",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-07T15:00:00+00:00",
     "round": 24
   },
   "212933": {
@@ -1929,7 +1929,7 @@
     "title": "RAAL La Louvière - Lommel SK",
     "home_team": "RAAL La Louvière",
     "away_team": "Lommel SK",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-06T19:45:00+00:00",
     "round": 24
   },
   "212934": {
@@ -1938,7 +1938,7 @@
     "title": "Royale Union Saint-Gilloise - Standard Liège",
     "home_team": "Royale Union Saint-Gilloise",
     "away_team": "Standard Liège",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-07T17:30:00+00:00",
     "round": 24
   },
   "212935": {
@@ -1947,7 +1947,7 @@
     "title": "SV Zulte Waregem - Cercle Brugge",
     "home_team": "SV Zulte Waregem",
     "away_team": "Cercle Brugge",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-07T18:15:00+00:00",
     "round": 24
   },
   "212936": {
@@ -1956,7 +1956,7 @@
     "title": "Sint-Truidense VV - Royal Antwerp FC",
     "home_team": "Sint-Truidense VV",
     "away_team": "Royal Antwerp FC",
-    "event_date": "2027-03-06T16:00:00+00:00",
+    "event_date": "2027-03-05T19:45:00+00:00",
     "round": 24
   },
   "212937": {
@@ -1965,7 +1965,7 @@
     "title": "Cercle Brugge - Royale Union Saint-Gilloise",
     "home_team": "Cercle Brugge",
     "away_team": "Royale Union Saint-Gilloise",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-14T15:00:00+00:00",
     "round": 25
   },
   "212938": {
@@ -1974,7 +1974,7 @@
     "title": "KAA Gent - SV Zulte Waregem",
     "home_team": "KAA Gent",
     "away_team": "SV Zulte Waregem",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-14T18:15:00+00:00",
     "round": 25
   },
   "212939": {
@@ -1983,7 +1983,7 @@
     "title": "KRC Genk - Sint-Truidense VV",
     "home_team": "KRC Genk",
     "away_team": "Sint-Truidense VV",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-14T12:30:00+00:00",
     "round": 25
   },
   "212940": {
@@ -1992,7 +1992,7 @@
     "title": "KV Kortrijk - Oud-Heverlee Leuven",
     "home_team": "KV Kortrijk",
     "away_team": "Oud-Heverlee Leuven",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-13T15:00:00+00:00",
     "round": 25
   },
   "212941": {
@@ -2001,7 +2001,7 @@
     "title": "RC Sporting Charleroi - Club Brugge KV",
     "home_team": "RC Sporting Charleroi",
     "away_team": "Club Brugge KV",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-13T17:15:00+00:00",
     "round": 25
   },
   "212942": {
@@ -2010,7 +2010,7 @@
     "title": "RSC Anderlecht - Lommel SK",
     "home_team": "RSC Anderlecht",
     "away_team": "Lommel SK",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-14T17:30:00+00:00",
     "round": 25
   },
   "212943": {
@@ -2019,7 +2019,7 @@
     "title": "Royal Antwerp FC - RAAL La Louvière",
     "home_team": "Royal Antwerp FC",
     "away_team": "RAAL La Louvière",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-13T19:45:00+00:00",
     "round": 25
   },
   "212944": {
@@ -2028,7 +2028,7 @@
     "title": "SK Beveren - KVC Westerlo",
     "home_team": "SK Beveren",
     "away_team": "KVC Westerlo",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-13T19:45:00+00:00",
     "round": 25
   },
   "212945": {
@@ -2037,7 +2037,7 @@
     "title": "Standard Liège - KV Mechelen",
     "home_team": "Standard Liège",
     "away_team": "KV Mechelen",
-    "event_date": "2027-03-13T16:00:00+00:00",
+    "event_date": "2027-03-12T19:45:00+00:00",
     "round": 25
   },
   "212946": {
@@ -2046,7 +2046,7 @@
     "title": "Club Brugge KV - KAA Gent",
     "home_team": "Club Brugge KV",
     "away_team": "KAA Gent",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-21T12:30:00+00:00",
     "round": 26
   },
   "212947": {
@@ -2055,7 +2055,7 @@
     "title": "KV Mechelen - RC Sporting Charleroi",
     "home_team": "KV Mechelen",
     "away_team": "RC Sporting Charleroi",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-20T15:00:00+00:00",
     "round": 26
   },
   "212948": {
@@ -2064,7 +2064,7 @@
     "title": "KVC Westerlo - Cercle Brugge",
     "home_team": "KVC Westerlo",
     "away_team": "Cercle Brugge",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-19T19:45:00+00:00",
     "round": 26
   },
   "212949": {
@@ -2073,7 +2073,7 @@
     "title": "Lommel SK - Royal Antwerp FC",
     "home_team": "Lommel SK",
     "away_team": "Royal Antwerp FC",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-20T19:45:00+00:00",
     "round": 26
   },
   "212950": {
@@ -2082,7 +2082,7 @@
     "title": "Oud-Heverlee Leuven - Royale Union Saint-Gilloise",
     "home_team": "Oud-Heverlee Leuven",
     "away_team": "Royale Union Saint-Gilloise",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-21T15:00:00+00:00",
     "round": 26
   },
   "212951": {
@@ -2091,7 +2091,7 @@
     "title": "RAAL La Louvière - KRC Genk",
     "home_team": "RAAL La Louvière",
     "away_team": "KRC Genk",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-20T19:45:00+00:00",
     "round": 26
   },
   "212952": {
@@ -2100,7 +2100,7 @@
     "title": "RSC Anderlecht - Standard Liège",
     "home_team": "RSC Anderlecht",
     "away_team": "Standard Liège",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-21T17:30:00+00:00",
     "round": 26
   },
   "212953": {
@@ -2109,7 +2109,7 @@
     "title": "SV Zulte Waregem - KV Kortrijk",
     "home_team": "SV Zulte Waregem",
     "away_team": "KV Kortrijk",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-20T17:15:00+00:00",
     "round": 26
   },
   "212954": {
@@ -2118,7 +2118,7 @@
     "title": "Sint-Truidense VV - SK Beveren",
     "home_team": "Sint-Truidense VV",
     "away_team": "SK Beveren",
-    "event_date": "2027-03-20T16:00:00+00:00",
+    "event_date": "2027-03-21T18:15:00+00:00",
     "round": 26
   },
   "212955": {
