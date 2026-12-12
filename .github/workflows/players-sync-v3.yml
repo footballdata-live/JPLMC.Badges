@@ -1,8 +1,13 @@
 name: players sync
 
 # =============================================================================
-#  JPL Fantasy Manager - spelerssynchronisatie  v3.0
+#  JPL Fantasy Manager - spelerssynchronisatie  v4.0
 # =============================================================================
+#  v4.0  Roept bouw_players_v4.0.py aan (12/12/2026). BSD schafte de v1-API
+#        af (410 Gone); v4.0 haalt spelers per club en de zoektocht op naam
+#        via de v2-routes. Gemeten: 0,1 tot 0,5 seconde per club, de
+#        looptijdwaarschuwing hieronder geldt voor de oude route.
+#
 #  v3.0  Roept bouw_players_v3.3.py aan.
 #
 #        Wat er sinds v2.0 veranderde aan het script:
@@ -23,7 +28,7 @@ name: players sync
 #
 #  Deze workflow hoort in .github/workflows/ van JPLMC.Badges.
 #  In dezelfde repo moeten staan:
-#     bouw_players_v3.3.py
+#     bouw_players_v4.0.py
 #     fm_basis_v2.json
 #
 #  Secrets in JPLMC.Badges -> Settings -> Secrets and variables -> Actions:
@@ -64,7 +69,7 @@ jobs:
           ls -la
           echo "--------------------------"
           ontbreekt=0
-          for f in bouw_players_v3.3.py fm_basis_v2.json; do
+          for f in bouw_players_v4.0.py fm_basis_v2.json; do
             if [ -f "$f" ]; then
               echo "OK        $f  ($(wc -c < "$f") bytes)"
             else
@@ -73,7 +78,8 @@ jobs:
             fi
           done
           for f in bouw_players.py bouw_players_v2.py bouw_players_v3.py \
-                   bouw_players_v3.1.py bouw_players_v3.2.py fm_basis.json; do
+                   bouw_players_v3.1.py bouw_players_v3.2.py bouw_players_v3.3.py \
+                   fm_basis.json; do
             if [ -f "$f" ]; then
               echo "LET OP    $f staat er nog - oude versie, mag weg"
             fi
@@ -92,7 +98,7 @@ jobs:
         run: |
           # pipefail is essentieel: zonder dit maskeert tee een crash van python
           set -o pipefail
-          python3 bouw_players_v3.3.py \
+          python3 bouw_players_v4.0.py \
             --basis fm_basis_v2.json \
             --uit players.json | tee uitvoer.log
           if grep -q '^WIJZIGING=ja' uitvoer.log; then
