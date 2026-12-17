@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-12T22:11:55Z",
+ "bijgewerkt": "2026-12-17T13:06:06Z",
  "seizoen": "26/27",
  "wedstrijden": {
   "220445": {
@@ -367,7 +367,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 94,
-   "stadion": "Stayen",
+   "stadion": "Daio Wasabi Stayen Stadium",
    "bsd_id": "587848"
   },
   "587856": {
@@ -965,7 +965,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 93,
-   "stadion": "Stayen",
+   "stadion": "Daio Wasabi Stayen Stadium",
    "bsd_id": "601412"
   },
   "601349": {
@@ -1057,7 +1057,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 93,
-   "stadion": "Stayen",
+   "stadion": "Daio Wasabi Stayen Stadium",
    "bsd_id": "601411"
   },
   "601375": {
@@ -1126,7 +1126,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 94,
-   "stadion": "Stayen",
+   "stadion": "Daio Wasabi Stayen Stadium",
    "bsd_id": "601410"
   },
   "601353": {
