@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-12-17T13:06:06Z",
+ "bijgewerkt": "2026-12-18T12:46:48Z",
  "seizoen": "26/27",
  "wedstrijden": {
   "220445": {
@@ -482,7 +482,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 93,
-   "stadion": "The King Power AT Den Dreef Stadium",
+   "stadion": "King Power at Den Dreef Stadium",
    "bsd_id": "601293"
   },
   "601226": {
@@ -620,7 +620,7 @@
    "away_pens": null,
    "status": "finished",
    "minuut": 93,
-   "stadion": "The King Power AT Den Dreef Stadium",
+   "stadion": "King Power at Den Dreef Stadium",
    "bsd_id": "601295"
   },
   "601262": {
@@ -781,7 +781,7 @@
    "away_pens": null,
    "status": "notstarted",
    "minuut": null,
-   "stadion": "The King Power AT Den Dreef Stadium",
+   "stadion": "King Power at Den Dreef Stadium",
    "bsd_id": "601294"
   },
   "221135": {
@@ -1163,15 +1163,15 @@
    "away_team": "Sint-Truidense VV",
    "home_team_id": "",
    "away_team_id": "244",
-   "home_score": null,
-   "away_score": null,
-   "home_score_90": null,
-   "away_score_90": null,
+   "home_score": 2,
+   "away_score": 0,
+   "home_score_90": 2,
+   "away_score_90": 0,
    "verlenging": false,
    "home_pens": null,
    "away_pens": null,
-   "status": "notstarted",
-   "minuut": null,
+   "status": "finished",
+   "minuut": 93,
    "stadion": "AIL Arena",
    "bsd_id": "601345"
   },
@@ -1186,15 +1186,15 @@
    "away_team": "SK Brann",
    "home_team_id": "245",
    "away_team_id": "",
-   "home_score": null,
-   "away_score": null,
-   "home_score_90": null,
-   "away_score_90": null,
+   "home_score": 2,
+   "away_score": 0,
+   "home_score_90": 2,
+   "away_score_90": 0,
    "verlenging": false,
    "home_pens": null,
    "away_pens": null,
-   "status": "notstarted",
-   "minuut": null,
+   "status": "finished",
+   "minuut": 94,
    "stadion": "Planet Group Arena",
    "bsd_id": "601384"
   }
