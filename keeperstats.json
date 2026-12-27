@@ -2,11 +2,10 @@
  "bron": "BSD player-stats + incidents",
  "seizoen": "2026-2027",
  "competitie": "Jupiler Pro League",
- "gegenereerd": "2026-12-27T12:34:18Z",
+ "gegenereerd": "2026-12-27T22:01:19Z",
  "controle": "gelijk aan playerstats.json",
  "wachten_nog": [
-  "212793",
-  "212860"
+  "212793"
  ],
  "events_verwerkt": [
   "211303",
@@ -142,9 +141,13 @@
   "212851",
   "212852",
   "212853",
+  "212854",
+  "212855",
   "212856",
+  "212857",
   "212858",
   "212859",
+  "212860",
   "212861",
   "224836",
   "588006",
@@ -220,44 +223,44 @@
   "7189": {
    "146": {
     "naam": "Tobe Leysen",
-    "wedstrijden": 2,
-    "minuten": 180,
+    "wedstrijden": 3,
+    "minuten": 270,
     "cleansheets": 0,
-    "reddingen": 10,
-    "tegen": 4,
+    "reddingen": 12,
+    "tegen": 5,
     "penaltys_gestopt": 0
    }
   },
   "7285": {
    "233": {
     "naam": "Taishi Brandon Nozawa",
-    "wedstrijden": 15,
-    "minuten": 1356,
+    "wedstrijden": 16,
+    "minuten": 1446,
     "cleansheets": 3,
-    "reddingen": 59,
-    "tegen": 29,
+    "reddingen": 65,
+    "tegen": 32,
     "penaltys_gestopt": 2
    }
   },
   "7334": {
    "240": {
     "naam": "Colin Coosemans",
-    "wedstrijden": 15,
-    "minuten": 1350,
+    "wedstrijden": 16,
+    "minuten": 1440,
     "cleansheets": 8,
-    "reddingen": 45,
-    "tegen": 12,
+    "reddingen": 51,
+    "tegen": 14,
     "penaltys_gestopt": 0
    }
   },
   "7366": {
    "244": {
     "naam": "Léo Kokubo",
-    "wedstrijden": 15,
-    "minuten": 1362,
+    "wedstrijden": 16,
+    "minuten": 1452,
     "cleansheets": 1,
-    "reddingen": 40,
-    "tegen": 30,
+    "reddingen": 44,
+    "tegen": 32,
     "penaltys_gestopt": 0
    }
   },
@@ -275,10 +278,10 @@
   "7464": {
    "245": {
     "naam": "Davy Roef",
-    "wedstrijden": 15,
-    "minuten": 1360,
-    "cleansheets": 6,
-    "reddingen": 60,
+    "wedstrijden": 16,
+    "minuten": 1450,
+    "cleansheets": 7,
+    "reddingen": 61,
     "tegen": 15,
     "penaltys_gestopt": 1
    }
@@ -286,11 +289,11 @@
   "7491": {
    "236": {
     "naam": "Brent Gabriel",
-    "wedstrijden": 9,
-    "minuten": 765,
+    "wedstrijden": 10,
+    "minuten": 860,
     "cleansheets": 1,
-    "reddingen": 33,
-    "tegen": 22,
+    "reddingen": 37,
+    "tegen": 24,
     "penaltys_gestopt": 0
    }
   },
@@ -374,11 +377,11 @@
   "7784": {
    "237": {
     "naam": "Ortwin De Wolf",
-    "wedstrijden": 5,
-    "minuten": 460,
+    "wedstrijden": 6,
+    "minuten": 555,
     "cleansheets": 1,
-    "reddingen": 16,
-    "tegen": 8,
+    "reddingen": 18,
+    "tegen": 9,
     "penaltys_gestopt": 0
    }
   },
@@ -418,10 +421,10 @@
   "42160": {
    "1827": {
     "naam": "Matthias Pieklak",
-    "wedstrijden": 15,
-    "minuten": 1354,
-    "cleansheets": 4,
-    "reddingen": 50,
+    "wedstrijden": 16,
+    "minuten": 1444,
+    "cleansheets": 5,
+    "reddingen": 55,
     "tegen": 20,
     "penaltys_gestopt": 1
    }
