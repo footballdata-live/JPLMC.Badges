@@ -1,0 +1,485 @@
+{
+ "bron": "BSD player-stats + incidents",
+ "seizoen": "2026-2027",
+ "competitie": "Jupiler Pro League",
+ "gegenereerd": "2026-12-27T12:34:18Z",
+ "controle": "gelijk aan playerstats.json",
+ "wachten_nog": [
+  "212793",
+  "212860"
+ ],
+ "events_verwerkt": [
+  "211303",
+  "211304",
+  "211305",
+  "211306",
+  "211307",
+  "211308",
+  "211309",
+  "211310",
+  "211311",
+  "211312",
+  "211313",
+  "211314",
+  "211315",
+  "211316",
+  "211317",
+  "211318",
+  "211319",
+  "211320",
+  "211321",
+  "211322",
+  "211323",
+  "211325",
+  "211327",
+  "211328",
+  "211329",
+  "211330",
+  "211331",
+  "211332",
+  "211333",
+  "211334",
+  "211335",
+  "211336",
+  "211337",
+  "211338",
+  "211339",
+  "211340",
+  "211341",
+  "211342",
+  "211343",
+  "211344",
+  "211345",
+  "211346",
+  "211347",
+  "211348",
+  "211349",
+  "211350",
+  "211351",
+  "211352",
+  "211353",
+  "211354",
+  "211355",
+  "211356",
+  "211357",
+  "211358",
+  "211359",
+  "211360",
+  "211361",
+  "211362",
+  "211363",
+  "211364",
+  "211365",
+  "212781",
+  "212782",
+  "212783",
+  "212784",
+  "212785",
+  "212786",
+  "212787",
+  "212788",
+  "212789",
+  "212790",
+  "212791",
+  "212792",
+  "212794",
+  "212795",
+  "212796",
+  "212797",
+  "212798",
+  "212799",
+  "212800",
+  "212801",
+  "212802",
+  "212803",
+  "212804",
+  "212805",
+  "212806",
+  "212807",
+  "212808",
+  "212809",
+  "212810",
+  "212811",
+  "212812",
+  "212813",
+  "212814",
+  "212815",
+  "212816",
+  "212817",
+  "212818",
+  "212819",
+  "212820",
+  "212821",
+  "212822",
+  "212823",
+  "212824",
+  "212825",
+  "212826",
+  "212827",
+  "212828",
+  "212829",
+  "212830",
+  "212831",
+  "212832",
+  "212833",
+  "212834",
+  "212835",
+  "212836",
+  "212837",
+  "212838",
+  "212839",
+  "212840",
+  "212841",
+  "212842",
+  "212843",
+  "212844",
+  "212845",
+  "212846",
+  "212847",
+  "212848",
+  "212849",
+  "212850",
+  "212851",
+  "212852",
+  "212853",
+  "212856",
+  "212858",
+  "212859",
+  "212861",
+  "224836",
+  "588006",
+  "643012"
+ ],
+ "keepers": {
+  "1678": {
+   "123": {
+    "naam": "Yann Sommer",
+    "wedstrijden": 16,
+    "minuten": 1449,
+    "cleansheets": 5,
+    "reddingen": 43,
+    "tegen": 18,
+    "penaltys_gestopt": 0
+   }
+  },
+  "3551": {
+   "242": {
+    "naam": "Dani van den Heuvel",
+    "wedstrijden": 15,
+    "minuten": 1366,
+    "cleansheets": 4,
+    "reddingen": 40,
+    "tegen": 20,
+    "penaltys_gestopt": 2
+   }
+  },
+  "3759": {
+   "116": {
+    "naam": "Vic Chambaere",
+    "wedstrijden": 1,
+    "minuten": 90,
+    "cleansheets": 0,
+    "reddingen": 2,
+    "tegen": 1,
+    "penaltys_gestopt": 0
+   }
+  },
+  "3845": {
+   "116": {
+    "naam": "Hervé Koffi",
+    "wedstrijden": 15,
+    "minuten": 1358,
+    "cleansheets": 9,
+    "reddingen": 25,
+    "tegen": 9,
+    "penaltys_gestopt": 0
+   }
+  },
+  "4050": {
+   "235": {
+    "naam": "Yann Lienard",
+    "wedstrijden": 3,
+    "minuten": 225,
+    "cleansheets": 1,
+    "reddingen": 17,
+    "tegen": 5,
+    "penaltys_gestopt": 0
+   }
+  },
+  "4419": {
+   "146": {
+    "naam": "Lucca Brughmans",
+    "wedstrijden": 13,
+    "minuten": 1175,
+    "cleansheets": 4,
+    "reddingen": 32,
+    "tegen": 18,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7189": {
+   "146": {
+    "naam": "Tobe Leysen",
+    "wedstrijden": 2,
+    "minuten": 180,
+    "cleansheets": 0,
+    "reddingen": 10,
+    "tegen": 4,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7285": {
+   "233": {
+    "naam": "Taishi Brandon Nozawa",
+    "wedstrijden": 15,
+    "minuten": 1356,
+    "cleansheets": 3,
+    "reddingen": 59,
+    "tegen": 29,
+    "penaltys_gestopt": 2
+   }
+  },
+  "7334": {
+   "240": {
+    "naam": "Colin Coosemans",
+    "wedstrijden": 15,
+    "minuten": 1350,
+    "cleansheets": 8,
+    "reddingen": 45,
+    "tegen": 12,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7366": {
+   "244": {
+    "naam": "Léo Kokubo",
+    "wedstrijden": 15,
+    "minuten": 1362,
+    "cleansheets": 1,
+    "reddingen": 40,
+    "tegen": 30,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7419": {
+   "237": {
+    "naam": "Nacho Miras",
+    "wedstrijden": 10,
+    "minuten": 903,
+    "cleansheets": 1,
+    "reddingen": 27,
+    "tegen": 25,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7464": {
+   "245": {
+    "naam": "Davy Roef",
+    "wedstrijden": 15,
+    "minuten": 1360,
+    "cleansheets": 6,
+    "reddingen": 60,
+    "tegen": 15,
+    "penaltys_gestopt": 1
+   }
+  },
+  "7491": {
+   "236": {
+    "naam": "Brent Gabriel",
+    "wedstrijden": 9,
+    "minuten": 765,
+    "cleansheets": 1,
+    "reddingen": 33,
+    "tegen": 22,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7507": {
+   "236": {
+    "naam": "Louis Bostyn",
+    "wedstrijden": 7,
+    "minuten": 585,
+    "cleansheets": 3,
+    "reddingen": 21,
+    "tegen": 5,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7522": {
+   "241": {
+    "naam": "Andreas Jungdal",
+    "wedstrijden": 16,
+    "minuten": 1443,
+    "cleansheets": 3,
+    "reddingen": 54,
+    "tegen": 37,
+    "penaltys_gestopt": 1
+   }
+  },
+  "7574": {
+   "238": {
+    "naam": "Marcos Hernán Peano",
+    "wedstrijden": 16,
+    "minuten": 1432,
+    "cleansheets": 3,
+    "reddingen": 50,
+    "tegen": 32,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7621": {
+   "239": {
+    "naam": "Lucas Pirard",
+    "wedstrijden": 2,
+    "minuten": 144,
+    "cleansheets": 0,
+    "reddingen": 8,
+    "tegen": 2,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7645": {
+   "243": {
+    "naam": "Martin Delavallée",
+    "wedstrijden": 1,
+    "minuten": 90,
+    "cleansheets": 1,
+    "reddingen": 0,
+    "tegen": 0,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7669": {
+   "243": {
+    "naam": "Mohamed Koné",
+    "wedstrijden": 15,
+    "minuten": 1352,
+    "cleansheets": 4,
+    "reddingen": 48,
+    "tegen": 23,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7710": {
+   "239": {
+    "naam": "Matthieu Epolo",
+    "wedstrijden": 15,
+    "minuten": 1293,
+    "cleansheets": 3,
+    "reddingen": 45,
+    "tegen": 25,
+    "penaltys_gestopt": 0
+   }
+  },
+  "7784": {
+   "237": {
+    "naam": "Ortwin De Wolf",
+    "wedstrijden": 5,
+    "minuten": 460,
+    "cleansheets": 1,
+    "reddingen": 16,
+    "tegen": 8,
+    "penaltys_gestopt": 0
+   }
+  },
+  "8769": {
+   "238": {
+    "naam": "Théo Radelet",
+    "wedstrijden": 1,
+    "minuten": 13,
+    "cleansheets": 0,
+    "reddingen": 0,
+    "tegen": 1,
+    "penaltys_gestopt": 0
+   }
+  },
+  "29282": {
+   "235": {
+    "naam": "Gaëtan Coucke",
+    "wedstrijden": 14,
+    "minuten": 1227,
+    "cleansheets": 2,
+    "reddingen": 40,
+    "tegen": 24,
+    "penaltys_gestopt": 1
+   }
+  },
+  "41575": {
+   "2414": {
+    "naam": "Johannes Schenk",
+    "wedstrijden": 16,
+    "minuten": 1387,
+    "cleansheets": 7,
+    "reddingen": 49,
+    "tegen": 23,
+    "penaltys_gestopt": 0
+   }
+  },
+  "42160": {
+   "1827": {
+    "naam": "Matthias Pieklak",
+    "wedstrijden": 15,
+    "minuten": 1354,
+    "cleansheets": 4,
+    "reddingen": 50,
+    "tegen": 20,
+    "penaltys_gestopt": 1
+   }
+  },
+  "56300": {
+   "2763": {
+    "naam": "Patrik Sigurdur Gunnarsson",
+    "wedstrijden": 2,
+    "minuten": 180,
+    "cleansheets": 0,
+    "reddingen": 7,
+    "tegen": 6,
+    "penaltys_gestopt": 0
+   }
+  },
+  "56820": {
+   "2763": {
+    "naam": "Marko Ilić",
+    "wedstrijden": 11,
+    "minuten": 996,
+    "cleansheets": 1,
+    "reddingen": 40,
+    "tegen": 23,
+    "penaltys_gestopt": 0
+   }
+  },
+  "65539": {
+   "2414": {
+    "naam": "Josua Lusamba Tshiolola",
+    "wedstrijden": 1,
+    "minuten": 59,
+    "cleansheets": 0,
+    "reddingen": 3,
+    "tegen": 1,
+    "penaltys_gestopt": 0
+   }
+  },
+  "90268": {
+   "242": {
+    "naam": "Kiany Vroman",
+    "wedstrijden": 1,
+    "minuten": 90,
+    "cleansheets": 0,
+    "reddingen": 2,
+    "tegen": 1,
+    "penaltys_gestopt": 0
+   }
+  },
+  "102337": {
+   "2763": {
+    "naam": "Tristen Alliet",
+    "wedstrijden": 3,
+    "minuten": 270,
+    "cleansheets": 0,
+    "reddingen": 10,
+    "tegen": 4,
+    "penaltys_gestopt": 0
+   }
+  }
+ }
+}
