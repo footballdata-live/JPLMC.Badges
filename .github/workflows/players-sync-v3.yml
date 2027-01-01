@@ -1,8 +1,13 @@
 name: players sync
 
 # =============================================================================
-#  JPL Fantasy Manager - spelerssynchronisatie  v4.0
+#  JPL Fantasy Manager - spelerssynchronisatie  v4.1
 # =============================================================================
+#  v4.1  Roept bouw_players_v4.1.py aan (01/01/2027, wintertransfers): letters
+#        zoals ø en ł, melding bij een ontbrekende marktwaarde, en een verslag
+#        in spelersverslag.md en .json. Dat verslag wordt mee gecommit, ook
+#        als players.json zelf niet wijzigde.
+#
 #  v4.0  Roept bouw_players_v4.0.py aan (12/12/2026). BSD schafte de v1-API
 #        af (410 Gone); v4.0 haalt spelers per club en de zoektocht op naam
 #        via de v2-routes. Gemeten: 0,1 tot 0,5 seconde per club, de
@@ -28,8 +33,9 @@ name: players sync
 #
 #  Deze workflow hoort in .github/workflows/ van JPLMC.Badges.
 #  In dezelfde repo moeten staan:
-#     bouw_players_v4.0.py
+#     bouw_players_v4.1.py
 #     fm_basis_v2.json
+#     spelers_handmatig.json   (optioneel: marktwaarden en koppelingen met de hand)
 #
 #  Secrets in JPLMC.Badges -> Settings -> Secrets and variables -> Actions:
 #     BSD_KEY           BSD API-token
@@ -69,7 +75,7 @@ jobs:
           ls -la
           echo "--------------------------"
           ontbreekt=0
-          for f in bouw_players_v4.0.py fm_basis_v2.json; do
+          for f in bouw_players_v4.1.py fm_basis_v2.json; do
             if [ -f "$f" ]; then
               echo "OK        $f  ($(wc -c < "$f") bytes)"
             else
@@ -98,13 +104,21 @@ jobs:
         run: |
           # pipefail is essentieel: zonder dit maskeert tee een crash van python
           set -o pipefail
-          python3 bouw_players_v4.0.py \
+          python3 bouw_players_v4.1.py \
             --basis fm_basis_v2.json \
+            --handmatig spelers_handmatig.json \
+            --stats playerstats.json \
+            --verslag spelersverslag \
             --uit players.json | tee uitvoer.log
           if grep -q '^WIJZIGING=ja' uitvoer.log; then
             echo "gewijzigd=ja" >> "$GITHUB_OUTPUT"
           else
             echo "gewijzigd=nee" >> "$GITHUB_OUTPUT"
+          fi
+          if grep -q '^VERSLAG=ja' uitvoer.log; then
+            echo "verslag=ja" >> "$GITHUB_OUTPUT"
+          else
+            echo "verslag=nee" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Samenvatting
@@ -125,19 +139,30 @@ jobs:
               echo "### Afgebroken"
               grep -A3 '^FOUT' uitvoer.log || true
             fi
+            if [ -f spelersverslag.md ]; then
+              echo ""
+              head -60 spelersverslag.md
+            fi
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Committen en pushen
-        if: steps.bouw.outputs.gewijzigd == 'ja'
+        if: steps.bouw.outputs.gewijzigd == 'ja' || steps.bouw.outputs.verslag == 'ja'
         run: |
           git config user.name  "matchcenter-bot"
           git config user.email "matchcenter.bot@users.noreply.github.com"
           git add players.json
+          for f in spelersverslag.md spelersverslag.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "Geen verschil ten opzichte van de vorige versie."
             exit 0
           fi
-          git commit -m "players.json bijgewerkt [auto]"
+          if git diff --cached --quiet -- players.json; then
+            git commit -m "spelersverslag bijgewerkt [auto]"
+          else
+            git commit -m "players.json bijgewerkt [auto]"
+          fi
           git push
 
       - name: Worker-cache legen
