@@ -4,28 +4,15 @@ on:
 permissions:
   contents: read
 jobs:
-  proef:
+  meting:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 335
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Proefrun (publiceert niets)
+      - name: Spelerscijfers tijdens een match (leest enkel)
         env:
           BSD_KEY: ${{ secrets.BSD_KEY }}
-        run: |
-          cp players.json /tmp/oud.json
-          python3 bouw_players_v4.2.py --basis fm_basis_v2.json --handmatig spelers_handmatig.json --stats playerstats.json --verslag spelersverslag --uit players.json
-          echo "=== VERSLAG"; sed -n '1,45p' spelersverslag.md
-          python3 - <<'P'
-          import json
-          o,n=[json.load(open(x))['players'] for x in ('/tmp/oud.json','players.json')]
-          print('=== VERSCHIL',len(o),'->',len(n))
-          for i in o:
-              if i not in n: print('WEG',i,o[i]['naam'],o[i]['club'])
-              elif o[i]!=n[i]: print('ANDERS',o[i],n[i])
-          for i in n:
-              if i not in o: print('BIJ',i,n[i])
-          P
+        run: python3 meet_live.py
