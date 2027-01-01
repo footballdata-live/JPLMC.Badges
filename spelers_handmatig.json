@@ -12,5 +12,22 @@
   "188903": {"id": "9032", "naam": "Xander Dierckx (Antwerp), stond onder 7294 zonder minuten"},
   "1468": {"id": "90363", "naam": "Isaac Cisse = Isaac Ismael Cisse (Charleroi), stond onder 117308 zonder minuten"}
  },
- "akkoord": {}
+ "akkoord": {},
+ "vertrokken": {
+  "62398": {"naam": "Cassius Mailula", "club": "KV Kortrijk", "reden": "huur afgelopen juni 2026, speelt bij Mamelodi Sundowns"},
+  "78154": {"naam": "Atli Barkarson", "club": "SV Zulte Waregem", "reden": "sinds 02/02/2026 bij Sogndal"},
+  "7644": {"naam": "René Mitongo", "club": "Standard Liège", "reden": "29/07/2026 naar Trabzonspor, verhuurd aan Estrela Amadora"},
+  "7214": {"naam": "Chukwubuikem Ikwuemesi", "club": "Oud-Heverlee Leuven", "reden": "18/12/2026 naar Rode Ster Belgrado"},
+  "65528": {"naam": "Dante Rigo", "club": "SK Beveren", "reden": "contract ontbonden 03/09/2026"}
+ },
+ "nagekeken": {
+  "206688": {"naam": "Lukas Rocha Torres (Cercle)", "databron": "geen club"},
+  "89777": {"naam": "Sam Behaeghe (Cercle)", "databron": "geen club"},
+  "213629": {"naam": "Yanis Asghir (Mechelen)", "databron": "geen club"},
+  "148403": {"naam": "Philippe Bibout (Westerlo)", "databron": "geen club"},
+  "77248": {"naam": "Noa Ojea Cobiella (Anderlecht)", "databron": "geen club"},
+  "213646": {"naam": "Florian Van Bever (Zulte Waregem)", "databron": "geen club"},
+  "176296": {"naam": "Adeshina Ayodele (Mechelen)", "databron": "geen club"},
+  "64499": {"naam": "Marco Decherf (Mechelen)", "databron": "geen club"}
+ }
 }
