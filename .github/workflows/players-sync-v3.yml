@@ -1,180 +1,18 @@
 name: players sync
-
-# =============================================================================
-#  JPL Fantasy Manager - spelerssynchronisatie  v4.2
-# =============================================================================
-#  v4.2  Roept bouw_players_v4.2.py aan (01/01/2027): spelerslinks op de
-#        selectiepagina's die geen nummer hebben of van iemand anders zijn.
-#
-#  v4.1  Roept bouw_players_v4.1.py aan (01/01/2027, wintertransfers): letters
-#        zoals ø en ł, melding bij een ontbrekende marktwaarde, en een verslag
-#        in spelersverslag.md en .json. Dat verslag wordt mee gecommit, ook
-#        als players.json zelf niet wijzigde.
-#
-#  v4.0  Roept bouw_players_v4.0.py aan (12/12/2026). BSD schafte de v1-API
-#        af (410 Gone); v4.0 haalt spelers per club en de zoektocht op naam
-#        via de v2-routes. Gemeten: 0,1 tot 0,5 seconde per club, de
-#        looptijdwaarschuwing hieronder geldt voor de oude route.
-#
-#  v3.0  Roept bouw_players_v3.3.py aan.
-#
-#        Wat er sinds v2.0 veranderde aan het script:
-#        - v3.0 laagsgewijs koppelen in plaats van speler per speler, zodat
-#          een zachte match nooit een BSD-record wegneemt dat een hardere
-#          match nodig had
-#        - v3.1 voortgang per club, meer pogingen, en een harde stop bij een
-#          daling van meer dan 15 procent ten opzichte van de vorige publicatie
-#        - v3.2 koppelen op Pro League-ID; BSD's clubtoewijzing wordt
-#          genegeerd omdat die achterloopt op de transfers
-#        - v3.3 brede zoektocht voor wie niet koppelt, plus een handmatige
-#          uitsluitingslijst voor spelers die nog in een Pro League-selectie
-#          staan maar aantoonbaar weg zijn
-#
-#        LOOPTIJD: reken op 4 tot 6 minuten. Het BSD-endpoint /api/players/
-#        is traag (soms 40 seconden voor een club) en de brede zoektocht doet
-#        er nog enkele calls bij. De timeout staat daarom op 20 minuten.
-#
-#  Deze workflow hoort in .github/workflows/ van JPLMC.Badges.
-#  In dezelfde repo moeten staan:
-#     bouw_players_v4.2.py
-#     fm_basis_v2.json
-#     spelers_handmatig.json   (optioneel: marktwaarden en koppelingen met de hand)
-#
-#  Secrets in JPLMC.Badges -> Settings -> Secrets and variables -> Actions:
-#     BSD_KEY           BSD API-token
-#     MANAGER_API_KEY   voor het legen van de Worker-cache
-#
-#  Regelset 10.5: 05:00 en 17:00 Belgische tijd. GitHub draait op UTC, dus in
-#  de zomertijd 03:00 en 15:00. Eind oktober moet dit 04:00 en 16:00 worden om
-#  dezelfde lokale tijden te houden.
-# =============================================================================
-
 on:
-  schedule:
-    - cron: '0 3 * * *'
-    - cron: '0 15 * * *'
   workflow_dispatch:
-
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  sync:
+  proef:
     runs-on: ubuntu-latest
     timeout-minutes: 20
-
     steps:
-      - name: Repo uitchecken
-        uses: actions/checkout@v4
-
-      - name: Python klaarzetten
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-
-      - name: Bestanden controleren
-        run: |
-          echo "--- inhoud van de repo ---"
-          ls -la
-          echo "--------------------------"
-          ontbreekt=0
-          for f in bouw_players_v4.2.py fm_basis_v2.json; do
-            if [ -f "$f" ]; then
-              echo "OK        $f  ($(wc -c < "$f") bytes)"
-            else
-              echo "ONTBREEKT $f"
-              ontbreekt=1
-            fi
-          done
-          for f in bouw_players.py bouw_players_v2.py bouw_players_v3.py \
-                   bouw_players_v3.1.py bouw_players_v3.2.py bouw_players_v3.3.py \
-                   fm_basis.json; do
-            if [ -f "$f" ]; then
-              echo "LET OP    $f staat er nog - oude versie, mag weg"
-            fi
-          done
-          if [ "$ontbreekt" = "1" ]; then
-            echo ""
-            echo "Een vereist bestand ontbreekt in de repo."
-            exit 1
-          fi
-
-      - name: players.json bouwen
-        id: bouw
-        shell: bash
+      - name: Clubs volgens de databron (publiceert niets)
         env:
           BSD_KEY: ${{ secrets.BSD_KEY }}
-        run: |
-          # pipefail is essentieel: zonder dit maskeert tee een crash van python
-          set -o pipefail
-          python3 bouw_players_v4.2.py \
-            --basis fm_basis_v2.json \
-            --handmatig spelers_handmatig.json \
-            --stats playerstats.json \
-            --verslag spelersverslag \
-            --uit players.json | tee uitvoer.log
-          if grep -q '^WIJZIGING=ja' uitvoer.log; then
-            echo "gewijzigd=ja" >> "$GITHUB_OUTPUT"
-          else
-            echo "gewijzigd=nee" >> "$GITHUB_OUTPUT"
-          fi
-          if grep -q '^VERSLAG=ja' uitvoer.log; then
-            echo "verslag=ja" >> "$GITHUB_OUTPUT"
-          else
-            echo "verslag=nee" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Samenvatting
-        if: always()
-        shell: bash
-        run: |
-          if [ ! -f uitvoer.log ]; then
-            echo "Geen uitvoer.log - het script is niet tot draaien gekomen."
-            exit 0
-          fi
-          {
-            echo "## Spelerssynchronisatie"
-            echo ""
-            grep -E '^  (in de databank|via Pro League-ID|via naam|via zoektocht|geen BSD-record)' \
-              uitvoer.log || true
-            echo ""
-            if grep -q '^FOUT' uitvoer.log; then
-              echo "### Afgebroken"
-              grep -A3 '^FOUT' uitvoer.log || true
-            fi
-            if [ -f spelersverslag.md ]; then
-              echo ""
-              head -60 spelersverslag.md
-            fi
-          } >> "$GITHUB_STEP_SUMMARY"
-
-      - name: Committen en pushen
-        if: steps.bouw.outputs.gewijzigd == 'ja' || steps.bouw.outputs.verslag == 'ja'
-        run: |
-          git config user.name  "matchcenter-bot"
-          git config user.email "matchcenter.bot@users.noreply.github.com"
-          git add players.json
-          for f in spelersverslag.md spelersverslag.json; do
-            if [ -f "$f" ]; then git add "$f"; fi
-          done
-          if git diff --cached --quiet; then
-            echo "Geen verschil ten opzichte van de vorige versie."
-            exit 0
-          fi
-          if git diff --cached --quiet -- players.json; then
-            git commit -m "spelersverslag bijgewerkt [auto]"
-          else
-            git commit -m "players.json bijgewerkt [auto]"
-          fi
-          git push
-
-      - name: Worker-cache legen
-        if: steps.bouw.outputs.gewijzigd == 'ja'
-        continue-on-error: true
-        env:
-          MANAGER_API_KEY: ${{ secrets.MANAGER_API_KEY }}
-        run: |
-          curl -sS -X POST \
-            -H "X-API-Key: ${MANAGER_API_KEY}" \
-            https://manager.matchcenter-bot.workers.dev/admin/cache/clear \
-            || echo "Cache legen mislukt - niet kritiek."
+        run: python3 proef_clubs.py
