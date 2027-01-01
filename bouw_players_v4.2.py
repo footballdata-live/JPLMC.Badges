@@ -406,6 +406,23 @@ def kern_tokens(naam):
     return set(t for t in tokens(naam) if t not in RUIS)
 
 
+# v4.2: beloftenploegen waarvan de naam niet op die van de club lijkt
+BELOFTEN = {'club nxt': 'Club Brugge KV', 'rsca futures': 'RSC Anderlecht'}
+CLUBRUIS = {'kv', 'kvc', 'krc', 'kaa', 'rsc', 'royal', 'royale', 'rc', 'fc', 'sk', 'sv', 'vv',
+            'club', 'sporting', 'jong', 'reserve', 'union', 'saint', 'sint', 'oud', 'u23', 'u21', 'liege'}
+
+
+def zelfde_club(club, bsd_club):
+    """v4.2: is de club volgens BSD dezelfde club, of haar beloftenploeg?"""
+    laag = (bsd_club or '').lower()
+    for stuk, hoort in BELOFTEN.items():
+        if stuk in laag:
+            return hoort == club
+    if ('cercle' in club.lower()) != ('cercle' in laag):
+        return False
+    return bool((kern_tokens(club) - CLUBRUIS) & (kern_tokens(bsd_club) - CLUBRUIS))
+
+
 def plat(naam):
     return ' '.join(sorted(tokens(naam)))
 
@@ -773,6 +790,7 @@ via_naam   = 0
 via_zoek   = 0
 uitgesloten = []
 gevonden_via_zoek = []
+andere_club = []                                 # v4.2
 nieuw_lijst = []
 verplaatst = []
 geen_bsd   = []
@@ -829,9 +847,18 @@ for club in sorted(pl_squads):
         #    hem al bevestigd. Club en positie komen hieronder van de Pro
         #    League, dus BSD's clubtoewijzing verandert niets.
         if b is None:
-            b = zoekBijBSD(s['naam'])
-            if b is None and s.get('naam_alt'):                # v4.2
-                b = zoekBijBSD(s['naam_alt'])
+            # v4.2: is de link zonder nummer, van iemand anders, of wijkt de
+            # naam ervan af, dan heeft de Pro League de speler niet echt
+            # bevestigd. Dan telt enkel een treffer bij dezelfde club. Zo bleef
+            # Jules Ahoka bij Antwerp staan na zijn transfer naar Sunderland.
+            onzeker = str(s['pl_id']).startswith('x-') or bool(s.get('naam_alt'))
+            for zoeknaam in (s['naam'], s.get('naam_alt')):
+                if b is not None or not zoeknaam:
+                    continue
+                b = zoekBijBSD(zoeknaam)
+                if b is not None and onzeker and not zelfde_club(club, b.get('bsd_club')):
+                    andere_club.append((club, s['naam'], s['pos'], b['id'], b.get('bsd_club'), str(s['pl_id'])))
+                    b = None
             if b is not None:
                 methode = 'zoek'
                 via_zoek += 1
@@ -914,6 +941,11 @@ if gevonden_via_zoek:
     for club, naam, bid, bsdclub in sorted(gevonden_via_zoek):
         vlag = '' if (bsdclub or '') == club else '   <- BSD zegt: %s' % (bsdclub or '?')
         print('  %-26s %-28s id=%-8s%s' % (club[:26], naam[:28], bid, vlag))
+
+if andere_club:                                  # v4.2
+    print('\nNAAM GEVONDEN BIJ EEN ANDERE CLUB (%d) - niet koopbaar:' % len(andere_club))
+    for club, naam, pos, bid, bsdclub, plid in sorted(andere_club, key=lambda x: x[:2]):
+        print('  %-26s %-28s id=%-8s BSD zegt: %s' % (club[:26], naam[:28], bid, bsdclub))
 
 if geen_bsd:
     print('\nGEEN BSD-RECORD (%d) - niet koopbaar:' % len(geen_bsd))
@@ -1070,6 +1102,11 @@ def maak_verslag():
     for club, naam, pos, nr in sorted(geen_bsd):
         if (club, naam) not in gekoppeld_aan:
             pid = next((s['pl_id'] for s in pl_squads[club] if s['naam'] == naam), '?')
+            elders = [x for x in andere_club if x[0] == club and x[1] == naam]      # v4.2
+            if elders:
+                twijfel.append('Staat bij de Pro League bij %s, maar de databron kent die naam enkel bij %s, dus niet te koop: %s (%s). [Pro League-ID %s, databron %s]'
+                               % (club, elders[0][4], naam, pos or '?', pid, elders[0][3]))
+                continue
             twijfel.append('Ingeschreven maar onbekend bij de databron, dus niet te koop: %s (%s, %s). [Pro League-ID %s]'
                            % (naam, club, pos or '?', pid))
 
