@@ -42,6 +42,13 @@
 #     "marktwaarden": {"<speler-ID>": {"mv": 3000000, "naam": "...", "bron": "..."}}
 #     "koppelingen":  {"<Pro League-ID>": {"id": "<speler-ID>", "naam": "..."}}
 #     "akkoord":      {"<speler-ID>": "waarom de laagste prijs klopt"}
+#     "vertrokken":   {"<speler-ID>": {"naam":..., "club":..., "reden":...}}
+#                     v4.2: niet te koop zolang de Pro League hem bij DIE club
+#                     laat staan. Tekent hij bij een andere club uit de JPL,
+#                     dan komt hij vanzelf terug.
+#     "nagekeken":    {"<speler-ID>": {"naam":..., "databron":...}}
+#                     v4.2: de databron zet hem elders, maar hij hoort wel bij
+#                     zijn club. Wijzigt de databron, dan volgt een nieuwe melding.
 #
 #  v4.0 SPELERS VIA DE V2-ROUTES (12/12/2026)
 #  BSD schafte zijn volledige v1-API af: elke oude route geeft 410 Gone.
@@ -565,6 +572,8 @@ if os.path.exists(HAND_BESTAND):
 hand_mv      = {str(k): v['mv'] for k, v in (hand.get('marktwaarden') or {}).items()}
 hand_koppel  = {str(k): str(v['id']) for k, v in (hand.get('koppelingen') or {}).items()}
 hand_akkoord = set(str(k) for k in (hand.get('akkoord') or {}))
+hand_weg     = {str(k): v for k, v in (hand.get('vertrokken') or {}).items()}      # v4.2
+hand_nagezien = {str(k): v.get('databron') for k, v in (hand.get('nagekeken') or {}).items()}   # v4.2
 
 BEREIK  = {k: tuple(v) for k, v in basis['bereiken'].items()}
 CURVE   = basis.get('curve', 1.8)
@@ -869,6 +878,11 @@ for club in sorted(pl_squads):
             geen_bsd.append((club, s['naam'], s['pos'], s.get('nummer')))
             continue
 
+        weg = hand_weg.get(b['id'])                  # v4.2
+        if weg and weg.get('club') == club:
+            uitgesloten.append((club, s['naam'], weg.get('reden') or 'vertrokken'))
+            continue
+
         gebruikt_bsd.add(b['id'])
         bekend = prijzen.get(b['id'])
         if b['id'] in hand_mv:                       # v4.1
@@ -898,11 +912,30 @@ for club in sorted(pl_squads):
         if soort != 'bevroren' and not b.get('mv'):  # v4.1
             zonder_waarde.add(b['id'])
 
+# v4.2: de Pro League laat vertrokken spelers soms maanden staan. Zet de databron
+# iemand bij een andere club, dan komt dat in het verslag. Er gaat niemand
+# vanzelf uit: net aangekomen spelers staan bij de databron nog bij hun vorige
+# club, en wie verkocht is maar meteen teruggehuurd wordt, speelt gewoon verder.
+club_elders = {}
+for i, v in spelers.items():
+    rec = bsd_alle.get(i)
+    if rec:
+        dbclub = rec['bsd_club']
+    else:
+        d = bsd('/api/v2/players/%s/' % i, pogingen=2, stil=True)
+        if not d:
+            continue
+        dbclub = (d.get('current_team') or {}).get('name') or 'geen club'
+        time.sleep(0.1)
+    if not zelfde_club(v['club'], dbclub) and hand_nagezien.get(i) != dbclub:
+        club_elders[i] = dbclub
+
 print('  via Pro League-ID : %d' % via_plid)
 print('  via naam          : %d' % via_naam)
 print('  via zoektocht     : %d' % via_zoek)
 print('  in de databank    : %d' % len(spelers))
 print('  geen BSD-record   : %d (vallen weg)' % len(geen_bsd))
+print('  elders bij BSD    : %d (na te kijken)' % len(club_elders))       # v4.2
 if zonder_pos:
     print('  zonder bruikbare positie: %d' % zonder_pos)
 
@@ -1056,6 +1089,9 @@ def maak_verslag():
     gezien = {i: d for i, d in gezien.items() if i in zonder_waarde}
 
     twijfel = []
+    for i in sorted(club_elders, key=lambda x: (spelers[x]['club'], spelers[x]['naam'])):      # v4.2
+        twijfel.append('Databron zegt andere club: %s, %s, staat volgens de databron bij: %s. Vertrokken of net aangekomen? [%s]'
+                       % (wie(spelers[i]), prijs_tekst(spelers[i]['fm']), club_elders[i], i))
     for i in sorted(zonder_waarde, key=int):
         if i in hand_akkoord or (gezien[i] == 'start' and minuten.get(i, 0) < 90):
             continue
@@ -1071,7 +1107,7 @@ def maak_verslag():
     for i, rec in sorted(bsd_alle.items(), key=lambda x: -minuten.get(x[0], 0)):
         if i in spelers or not minuten.get(i):
             continue
-        if plat(rec['naam']) in UITGESLOTEN:
+        if plat(rec['naam']) in UITGESLOTEN or i in hand_weg:
             continue
         b0 = prijzen.get(i)
         if b0 and b0.get('pl_id') and str(b0['pl_id']) not in pl_ids:
