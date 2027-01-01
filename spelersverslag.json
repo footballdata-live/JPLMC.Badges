@@ -2,15 +2,16 @@
  "twijfel": [
   "Geen marktwaarde: Kewan Vemba (SV Zulte Waregem, F) staat op de laagste prijs, 6,0 mln. Speelde 1 minuten. [7777]",
   "Geen marktwaarde: Louie Van Gelder (Royal Antwerp FC, M) staat op de laagste prijs, 5,0 mln. Speelde 32 minuten. [12099]",
-  "Geen marktwaarde: Ali Sylla (KAA Gent, F) staat op de laagste prijs, 6,0 mln. Speelde 0 minuten. [103265]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Ilian Temperman (Cercle Brugge, F). [Pro League-ID 191091]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Abubakar Abdullahi (KAA Gent, F). [Pro League-ID 183711]",
+  "Staat bij de Pro League bij KAA Gent, maar de databron kent die naam enkel bij ES Thaon, dus niet te koop: Ali Sylla (F). [Pro League-ID 183710, databron 103265]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Emmanuel Sarfo (KRC Genk, D). [Pro League-ID 171988]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Moussa Kone (KRC Genk, M). [Pro League-ID 1686]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Jahnilo Wiegel Triebel (KVC Westerlo, G). [Pro League-ID 1487]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Elijah Odede (Lommel SK, F). [Pro League-ID 1679]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Nikoloz Chikovani (RC Sporting Charleroi, D). [Pro League-ID x-nikoloz-chikovani]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Joshua-Williame Nga Kana (RSC Anderlecht, M). [Pro League-ID 183851]",
+  "Staat bij de Pro League bij Royal Antwerp FC, maar de databron kent die naam enkel bij Sunderland, dus niet te koop: Jules Ahoka (M). [Pro League-ID x-jules-ahoka, databron 37161]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Muhammadali Urinboev (Royal Antwerp FC, F). [Pro League-ID x-muhammadali-urinboev]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Don Emmanuel Lomami (Royale Union Saint-Gilloise, F). [Pro League-ID 1789]",
   "Ingeschreven maar onbekend bij de databron, dus niet te koop: Ahmad Aburasyin (Sint-Truidense VV, G). [Pro League-ID 1621]",
@@ -39,10 +40,16 @@
   "13533": "start",
   "152326": "start",
   "7777": "01/01/2027",
-  "12099": "01/01/2027",
-  "103265": "01/01/2027"
+  "12099": "01/01/2027"
  },
  "log": [
+  {
+   "wanneer": "01/01/2027 15u21",
+   "regels": [
+    "Weg: Ali Sylla (KAA Gent, F)",
+    "Weg: Jules Ahoka (Royal Antwerp FC, M)"
+   ]
+  },
   {
    "wanneer": "01/01/2027 15u15",
    "regels": [
@@ -78,5 +85,5 @@
    ]
   }
  ],
- "bijgewerkt": "01/01/2027 15u15"
+ "bijgewerkt": "01/01/2027 15u21"
 }
