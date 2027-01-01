@@ -1,5 +1,16 @@
 {
- "marktwaarden": {},
- "koppelingen": {},
+ "marktwaarden": {
+  "64499": {"mv": 50000, "naam": "Marco Decherf", "bron": "Transfermarkt, september 2026"}
+ },
+ "koppelingen": {
+  "1588": {"id": "15934", "naam": "Elohim Kabore = Moise Kabore (Beveren)"},
+  "1465": {"id": "31011", "naam": "Cheick Conde = Cheick Oumar Conde (Beveren)"},
+  "1636": {"id": "3838", "naam": "Jannik Robatsch = Jannik Thomas Robatsch (Beveren)"},
+  "1623": {"id": "3216", "naam": "Emmanuel Tsimba = Felix Tsimba (Westerlo)"},
+  "79169": {"id": "3403", "naam": "Michel Balikwisha = Michel Ange Balikwisha (Gent)"},
+  "1590": {"id": "5644", "naam": "Leo Hjelde = Leo Fuhr Hjelde (Mechelen)"},
+  "188903": {"id": "9032", "naam": "Xander Dierckx (Antwerp), stond onder 7294 zonder minuten"},
+  "1468": {"id": "90363", "naam": "Isaac Cisse = Isaac Ismael Cisse (Charleroi), stond onder 117308 zonder minuten"}
+ },
  "akkoord": {}
 }
