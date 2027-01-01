@@ -1,6 +1,6 @@
 # Spelerswissels Fantasy Manager
 
-Laatste nieuws: 01/01/2027 15u21
+Laatste nieuws: 01/01/2027 15u35
 
 ## Na te kijken (16)
 
@@ -22,6 +22,14 @@ Laatste nieuws: 01/01/2027 15u21
 - Ingeschreven maar onbekend bij de databron, dus niet te koop: Bradley Nam James (Standard Liège, F). [Pro League-ID x-bradley-nam-james]
 
 ## Wijzigingen
+
+### 01/01/2027 15u35
+
+- Weg: Atli Barkarson (SV Zulte Waregem, D)
+- Weg: Cassius Mailula (KV Kortrijk, F)
+- Weg: Chukwubuikem Ikwuemesi (Oud-Heverlee Leuven, F)
+- Weg: Dante Rigo (SK Beveren, M)
+- Weg: René Mitongo (Standard Liège, F)
 
 ### 01/01/2027 15u21
 

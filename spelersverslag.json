@@ -44,6 +44,16 @@
  },
  "log": [
   {
+   "wanneer": "01/01/2027 15u35",
+   "regels": [
+    "Weg: Atli Barkarson (SV Zulte Waregem, D)",
+    "Weg: Cassius Mailula (KV Kortrijk, F)",
+    "Weg: Chukwubuikem Ikwuemesi (Oud-Heverlee Leuven, F)",
+    "Weg: Dante Rigo (SK Beveren, M)",
+    "Weg: René Mitongo (Standard Liège, F)"
+   ]
+  },
+  {
    "wanneer": "01/01/2027 15u21",
    "regels": [
     "Weg: Ali Sylla (KAA Gent, F)",
@@ -85,5 +95,5 @@
    ]
   }
  ],
- "bijgewerkt": "01/01/2027 15u21"
+ "bijgewerkt": "01/01/2027 15u35"
 }
