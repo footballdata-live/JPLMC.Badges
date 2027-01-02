@@ -1,6 +1,6 @@
 # Spelerswissels Fantasy Manager
 
-Laatste nieuws: 01/01/2027 15u35
+Laatste nieuws: 02/01/2027 10u50
 
 ## Na te kijken (16)
 
@@ -22,6 +22,10 @@ Laatste nieuws: 01/01/2027 15u35
 - Ingeschreven maar onbekend bij de databron, dus niet te koop: Bradley Nam James (Standard Liège, F). [Pro League-ID x-bradley-nam-james]
 
 ## Wijzigingen
+
+### 02/01/2027 10u50
+
+- Nieuw: Severin Nioule (RC Sporting Charleroi, F) aan 6,5 mln
 
 ### 01/01/2027 15u35
 

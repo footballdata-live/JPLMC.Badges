@@ -44,6 +44,12 @@
  },
  "log": [
   {
+   "wanneer": "02/01/2027 10u50",
+   "regels": [
+    "Nieuw: Severin Nioule (RC Sporting Charleroi, F) aan 6,5 mln"
+   ]
+  },
+  {
    "wanneer": "01/01/2027 15u35",
    "regels": [
     "Weg: Atli Barkarson (SV Zulte Waregem, D)",
@@ -95,5 +101,5 @@
    ]
   }
  ],
- "bijgewerkt": "01/01/2027 15u35"
+ "bijgewerkt": "02/01/2027 10u50"
 }
